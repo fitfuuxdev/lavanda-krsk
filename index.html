@@ -18,14 +18,14 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20fill%3D'%2315101F'%2F%3E%3Crect%20x%3D'16'%20y%3D'16'%20width%3D'32'%20height%3D'32'%20transform%3D'rotate(45%2032%2032)'%20fill%3D'none'%20stroke%3D'%23C9B3F5'%20stroke-width%3D'2'%2F%3E%3Ctext%20x%3D'32'%20y%3D'42'%20font-family%3D'Georgia%2Cserif'%20font-size%3D'26'%20font-weight%3D'700'%20text-anchor%3D'middle'%20fill%3D'%23C9B3F5'%3EL%3C%2Ftext%3E%3C%2Fsvg%3E">
 <script>document.documentElement.classList.add('js');</script>
 <link rel="stylesheet" href="css/fonts.css?v=1">
-<link rel="stylesheet" href="css/app.css?v=14">
+<link rel="stylesheet" href="css/app.css?v=15">
 <style>
 :root{--gold:#C9B3F5;--gold2:#e0d3f9;--gold3:#8576a2;--gold-rgb:201,179,245;--bg:#15101F;--bg-rgb:21,16,31;--onaccent:#15130c;--bg2:#1d1827;--card:#272230;--card2:#312d3a;--ink:#f1edf9;--mut:#a0a4aa;--line:rgba(201,179,245,.24);--line2:rgba(255,255,255,.09);--disp:'Cormorant Garamond',Georgia,serif;--body:'Manrope',system-ui,sans-serif;--script:'Marck Script',cursive}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Florist","name":"Студия «La`vanda»","url":"https://fitfuuxdev.github.io/lavanda-krsk/","image":"https://fitfuuxdev.github.io/lavanda-krsk/img/lavanda-krsk/og.jpg","telephone":"+79659030002","address":{"@type":"PostalAddress","streetAddress":"улица Республики, 27/4","addressLocality":"Красноярск","addressRegion":"Красноярский край","addressCountry":"RU"},"geo":{"@type":"GeoCoordinates","latitude":"56.01639","longitude":"92.854391"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"129","bestRating":"5"},"priceRange":"₽₽","openingHours":["Mo-Su 00:00-24:00"],"sameAs":["https://wa.me/79659030002","https://t.me/+79659030002","https://vk.ru/annaangel2210"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"La`vanda","item":"https://fitfuuxdev.github.io/lavanda-krsk/"}]}</script>
 </head>
-<body data-style="d">
+<body data-style="b" data-anim="up" data-decor="soft">
 
 <div id="pl" class="pl" aria-hidden="true"><span class="pl__mark">L</span><span class="pl__name">La`vanda</span><span class="pl__bar"><i></i></span></div>
 <div id="prog" aria-hidden="true"></div>
@@ -74,6 +74,9 @@
         <figure class="hero__photo">
           <img src="img/lavanda-krsk/hero-lg.webp" alt="La`vanda — цветы в Красноярске" width="1440" height="810" fetchpriority="high">
           <span class="hero__sheen" aria-hidden="true"></span>
+        </figure>
+        <figure class="hero__photo hero__photo--sub" aria-hidden="true">
+          <img src="img/lavanda-krsk/g01-sm.webp" alt="" loading="lazy" width="600" height="450">
         </figure>
       </div>
       <div class="hero__badge hero__badge--rating" data-par="-0.05"><b>★ 5,0</b><small>129 отзывов на 2ГИС</small></div>
@@ -164,11 +167,31 @@
   </div>
 </section>
 
+<section class="sec budgetsec" id="calc">
+  <div class="wrap">
+    <div class="sec__head" data-rv>
+      <div class="sec__tl"><span class="sec__num">04 · Калькулятор бюджета</span><h2>Подберём букет <em>под ваш бюджет</em></h2></div>
+      <p class="sec__lead">Двиньте ползунок — покажем, сколько позиций прайса укладывается в сумму, и подготовим сообщение для чата.</p>
+    </div>
+    <div class="budget" data-budget data-wa="79659030002" data-chat="https://wa.me/79659030002?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%C2%ABLa%60vanda%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%B1%D1%83%D0%BA%D0%B5%D1%82%20%E2%80%94%20%D0%BF%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0." data-qlabel="Написать в WhatsApp" data-prices="[2000]">
+      <div class="budget__row">
+        <label class="budget__lab" for="bg-lavanda-krsk">Ваш бюджет</label>
+        <input class="budget__range" id="bg-lavanda-krsk" type="range" min="1000" max="20000" step="500" value="5000">
+        <output class="budget__out" data-bout>5 000 ₽</output>
+      </div>
+      <p class="budget__res" data-bres></p>
+      <div class="budget__act">
+        <a class="btn-gold" data-blink href="https://wa.me/79659030002?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%C2%ABLa%60vanda%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%B1%D1%83%D0%BA%D0%B5%D1%82%20%E2%80%94%20%D0%BF%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0." target="_blank" rel="noopener"><span>Написать в WhatsApp</span><i>→</i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <section class="sec price" id="price">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">04 · Прайс</span><h2>Цены <em>без сюрпризов</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">05 · Прайс</span><h2>Цены <em>без сюрпризов</em></h2></div>
       <p class="sec__lead">1 позиция из прайса салона в 2ГИС. Выберите категорию — покажем состав и стоимость.</p>
     </div>
     <div data-tabs><div class="tabs" role="tablist"><button type="button" class="tb on" data-tab="g0" role="tab">Цветы</button></div><div class="panel on" data-panel="g0"><div class="plists"><ul class="plist"><li><span>Букет 💐</span><b>2000–15000 ₽</b></li></ul></div></div></div><p class="price-note">Цены из карточки 2ГИС на сегодня. Актуальную стоимость уточняйте в мессенджере или по телефону.</p>
@@ -178,7 +201,7 @@
 <section class="sec" id="photos">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">05 · Фото</span><h2>Фото <em>из карточки</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">06 · Фото</span><h2>Фото <em>из карточки</em></h2></div>
       <p class="sec__lead">210 фото в карточке 2ГИС — здесь лучшие из них. Нажмите на фото, чтобы открыть крупно.</p>
     </div>
     <div class="gal">
@@ -200,7 +223,7 @@
 <section class="sec sec--alt" id="reviews">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">06 · Отзывы</span><h2>Что говорят <em>клиенты</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">07 · Отзывы</span><h2>Что говорят <em>клиенты</em></h2></div>
       <p class="sec__lead">5,0 на 2ГИС · 129 оценок в карточке 2ГИС.</p>
     </div>
     <div class="revs">
@@ -217,7 +240,7 @@
 <section class="sec" id="how">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">07 · Как заказать</span><h2>От идеи до <em>букета</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">08 · Как заказать</span><h2>От идеи до <em>букета</em></h2></div>
     </div>
     <div class="steps">
       <div class="step" data-rv><span class="step__n">01</span><h3 class="step__t">Выбираете букет</h3><p class="step__d">Смотрите каталог и прайс на сайте или сразу пишете в мессенджер — подскажем, что подойдёт.</p></div>
@@ -231,7 +254,7 @@
 <section class="sec sec--alt" id="faq">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">08 · Вопросы</span><h2>Частые <em>вопросы</em></h2></div>
+      <div class="sec__tl"><span class="sec__num">09 · Вопросы</span><h2>Частые <em>вопросы</em></h2></div>
     </div>
     <div class="faq">
       <details class="acc" data-rv>
@@ -257,7 +280,7 @@
 <section class="sec" id="contacts">
   <div class="wrap">
     <div class="sec__head" data-rv>
-      <div class="sec__tl"><span class="sec__num">09 · Контакты</span><h2>Напишите — <em>подберём</em> букет</h2></div>
+      <div class="sec__tl"><span class="sec__num">10 · Контакты</span><h2>Напишите — <em>подберём</em> букет</h2></div>
       <p class="sec__lead">Ответим в мессенджере или по телефону, предложим варианты и назовём цену.</p>
     </div>
     <div class="cont__grid">
@@ -295,6 +318,6 @@
   </div>
 </div>
 
-<script src="js/app.js?v=14" defer></script>
+<script src="js/app.js?v=15" defer></script>
 </body>
 </html>
